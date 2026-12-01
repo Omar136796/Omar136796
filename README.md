@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Omar136796">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Final-year+CSE+student+%40+BRAC+University;CGPA+3.98+%2F+4.00+%C2%B7+Student+Tutor+for+Discrete+Maths;Thesis%3A+attacking+and+defending+LLMs;Full-stack+%C2%B7+AI%2FML+%C2%B7+Systems+%C2%B7+Embedded;Currently+learning+Data+Analysis" alt="Typing intro">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Final-year+CSE+student+%40+BRAC+University;CGPA+3.97+%2F+4.00+%C2%B7+Student+Tutor+for+Discrete+Maths;Thesis%3A+attacking+and+defending+LLMs;Full-stack+%C2%B7+AI%2FML+%C2%B7+Systems+%C2%B7+Embedded;Currently+learning+Data+Analysis" alt="Typing intro">
   </a>
 </p>
 
@@ -27,7 +27,7 @@ class OmarFaruk:
     university   = "BRAC University, Dhaka"
     degree       = "B.Sc. in Computer Science and Engineering"
     status       = "12th (final) semester, graduating January 2027"
-    cgpa         = 3.98                       # out of 4.00
+    cgpa         = 3.97                       # out of 4.00
     teaching     = "Student Tutor, CSE230: Discrete Mathematics (Fall 2026)"
     research     = "LLM security: copyright extraction attacks and machine unlearning"
     builds_with  = ["Python", "C", "C++", "Java", "JavaScript", "PHP", "SQL", "Verilog", "8086 Assembly"]
@@ -155,7 +155,7 @@ We propose **Adversarial Forget-Set Augmentation (AFSA)**. It takes the jailbrea
 | | |
 |---|---|
 | 🏅 | **5th place, CSE Thesis Poster Exhibition (Fall 2026)**, BRAC University, for *ATTACK ON LLMS* |
-| 🎓 | **CGPA 3.98 / 4.00**, B.Sc. in CSE, BRAC University |
+| 🎓 | **CGPA 3.97 / 4.00**, B.Sc. in CSE, BRAC University |
 | 🧑‍🏫 | **Student Tutor (ST), CSE230: Discrete Mathematics**, Fall 2026 |
 | 💰 | **Children of Freedom Fighter Scholarship**: 100% tuition waiver for the entire undergraduate program |
 | 💰 | **BRACU Merit Scholarship** for academic results: 75% waiver (8 semesters) and 50% waiver (2 semesters) |
