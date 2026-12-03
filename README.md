@@ -14,7 +14,6 @@
   <a href="mailto:omar136796@gmail.com"><img src="https://img.shields.io/badge/omar136796@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://omar136796.github.io"><img src="https://img.shields.io/badge/Portfolio-omar136796.github.io-0E7490?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.facebook.com/Omar136796"><img src="https://img.shields.io/badge/Facebook-Omar136796-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
-  <img src="https://img.shields.io/badge/Graduating-January_2027-22D3EE?style=flat-square&logo=bookstack&logoColor=white" alt="Graduating January 2027">
   <img src="https://komarev.com/ghpvc/?username=Omar136796&style=flat-square&color=0E7490&label=Profile+views" alt="Profile views">
 </p>
 
@@ -26,7 +25,7 @@
 class OmarFaruk:
     university   = "BRAC University, Dhaka"
     degree       = "B.Sc. in Computer Science and Engineering"
-    status       = "12th (final) semester, graduating January 2027"
+    status       = "12th (final) semester"
     cgpa         = 3.97                       # out of 4.00
     teaching     = "Student Tutor, CSE230: Discrete Mathematics (Fall 2026)"
     research     = "LLM security: copyright extraction attacks and machine unlearning"
