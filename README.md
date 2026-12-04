@@ -14,6 +14,7 @@
   <a href="mailto:omar136796@gmail.com"><img src="https://img.shields.io/badge/omar136796@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://omar136796.github.io"><img src="https://img.shields.io/badge/Portfolio-omar136796.github.io-0E7490?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.facebook.com/Omar136796"><img src="https://img.shields.io/badge/Facebook-Omar136796-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
+  <a href="https://www.linkedin.com/in/omar136796/"><img src="https://img.shields.io/badge/LinkedIn-Omar_Faruk-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://komarev.com/ghpvc/?username=Omar136796&style=flat-square&color=0E7490&label=Profile+views" alt="Profile views">
 </p>
 
@@ -198,6 +199,7 @@ You'll find me watching a movie or the latest anime, following **cricket** 🏏 
   <a href="mailto:omar136796@gmail.com"><img src="https://img.shields.io/badge/Email-omar136796%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.facebook.com/Omar136796"><img src="https://img.shields.io/badge/Facebook-Omar136796-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
   <a href="https://github.com/Omar136796"><img src="https://img.shields.io/badge/GitHub-Omar136796-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/omar136796/"><img src="https://img.shields.io/badge/LinkedIn-Omar_Faruk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 <p align="center">
